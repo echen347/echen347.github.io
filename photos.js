@@ -60,7 +60,7 @@ window.photoData = {
           "alt": "One eye of the lion at Namba Yasaka Shrine appears through hanging paper slips.",
           "theme": "Architecture",
           "place": "Osaka, Japan",
-          "order": 1,
+          "order": 2,
           "width": 1723,
           "height": 2585,
           "camera": "SONY ILCE-7M4",
@@ -70,6 +70,70 @@ window.photoData = {
           "aperture": "f/4.5",
           "iso": "ISO 100",
           "date": "2025:05:29 00:42:16"
+        },
+        {
+          "src": "photography/parking-exit.jpg",
+          "thumb": "photography/thumbs/parking-exit.jpg",
+          "preview": "photography/variants/parking-exit-024adf44f1f9e13a-1600.jpg",
+          "sources": {
+            "jpeg": [
+              {
+                "src": "photography/variants/parking-exit-024adf44f1f9e13a-600.jpg",
+                "width": 600,
+                "height": 400
+              },
+              {
+                "src": "photography/variants/parking-exit-024adf44f1f9e13a-1200.jpg",
+                "width": 1200,
+                "height": 800
+              },
+              {
+                "src": "photography/variants/parking-exit-024adf44f1f9e13a-1600.jpg",
+                "width": 1600,
+                "height": 1067
+              },
+              {
+                "src": "photography/variants/parking-exit-024adf44f1f9e13a-2400.jpg",
+                "width": 2400,
+                "height": 1600
+              }
+            ],
+            "webp": [
+              {
+                "src": "photography/variants/parking-exit-024adf44f1f9e13a-600.webp",
+                "width": 600,
+                "height": 400
+              },
+              {
+                "src": "photography/variants/parking-exit-024adf44f1f9e13a-1200.webp",
+                "width": 1200,
+                "height": 800
+              },
+              {
+                "src": "photography/variants/parking-exit-024adf44f1f9e13a-1600.webp",
+                "width": 1600,
+                "height": 1067
+              },
+              {
+                "src": "photography/variants/parking-exit-024adf44f1f9e13a-2400.webp",
+                "width": 2400,
+                "height": 1600
+              }
+            ]
+          },
+          "alt": "A red EXIT sign on a concrete pillar stands among diagonal cables, painted arrows, and empty parking spaces.",
+          "theme": "Architecture",
+          "place": "Atlanta",
+          "order": 3,
+          "width": 6707,
+          "height": 4471,
+          "camera": "SONY ILCE-7M4",
+          "lens": "SIGMA 60-600mm F4.5-6.3 DG DN OS Sports 023",
+          "focalLength": "600mm",
+          "shutterSpeed": "1/80s",
+          "aperture": "f/6.3",
+          "iso": "ISO 12800",
+          "date": "2025:08:28 23:12:29"
         },
         {
           "src": "photography/oculus-nyc.jpg",
@@ -124,7 +188,7 @@ window.photoData = {
           "alt": "The Oculus structure with One World Trade Center rising in the background in New York City.",
           "theme": "Architecture",
           "place": "New York City",
-          "order": 2,
+          "order": 4,
           "width": 3847,
           "height": 5770,
           "camera": "FUJIFILM X100V",
@@ -134,70 +198,6 @@ window.photoData = {
           "aperture": "f/11",
           "iso": "ISO 200",
           "date": "2025:02:01 15:18:36"
-        },
-        {
-          "src": "photography/parking-exit.jpg",
-          "thumb": "photography/thumbs/parking-exit.jpg",
-          "preview": "photography/variants/parking-exit-024adf44f1f9e13a-1600.jpg",
-          "sources": {
-            "jpeg": [
-              {
-                "src": "photography/variants/parking-exit-024adf44f1f9e13a-600.jpg",
-                "width": 600,
-                "height": 400
-              },
-              {
-                "src": "photography/variants/parking-exit-024adf44f1f9e13a-1200.jpg",
-                "width": 1200,
-                "height": 800
-              },
-              {
-                "src": "photography/variants/parking-exit-024adf44f1f9e13a-1600.jpg",
-                "width": 1600,
-                "height": 1067
-              },
-              {
-                "src": "photography/variants/parking-exit-024adf44f1f9e13a-2400.jpg",
-                "width": 2400,
-                "height": 1600
-              }
-            ],
-            "webp": [
-              {
-                "src": "photography/variants/parking-exit-024adf44f1f9e13a-600.webp",
-                "width": 600,
-                "height": 400
-              },
-              {
-                "src": "photography/variants/parking-exit-024adf44f1f9e13a-1200.webp",
-                "width": 1200,
-                "height": 800
-              },
-              {
-                "src": "photography/variants/parking-exit-024adf44f1f9e13a-1600.webp",
-                "width": 1600,
-                "height": 1067
-              },
-              {
-                "src": "photography/variants/parking-exit-024adf44f1f9e13a-2400.webp",
-                "width": 2400,
-                "height": 1600
-              }
-            ]
-          },
-          "alt": "A red EXIT sign on a concrete pillar stands among diagonal cables, painted arrows, and empty parking spaces.",
-          "theme": "Architecture",
-          "place": "",
-          "order": 3,
-          "width": 6707,
-          "height": 4471,
-          "camera": "SONY ILCE-7M4",
-          "lens": "SIGMA 60-600mm F4.5-6.3 DG DN OS Sports 023",
-          "focalLength": "600mm",
-          "shutterSpeed": "1/80s",
-          "aperture": "f/6.3",
-          "iso": "ISO 12800",
-          "date": "2025:08:28 23:12:29"
         },
         {
           "src": "photography/uji-station-arches.jpg",
@@ -252,7 +252,7 @@ window.photoData = {
           "alt": "Repetitive concrete arches creating a tunnel effect inside Uji Station, Japan.",
           "theme": "Architecture",
           "place": "Uji, Japan",
-          "order": 4,
+          "order": 5,
           "width": 1869,
           "height": 2336,
           "camera": "SONY ILCE-7M4",
@@ -315,8 +315,8 @@ window.photoData = {
           },
           "alt": "Orange sunset sky beside a glass facade with vertical mullions.",
           "theme": "Architecture",
-          "place": "",
-          "order": 6,
+          "place": "Atlanta",
+          "order": 9,
           "width": 5547,
           "height": 3120,
           "camera": "SONY ILCE-7M4",
@@ -370,7 +370,7 @@ window.photoData = {
           "alt": "Steel escalators cross a circular opening in the roof, with clouds beyond.",
           "theme": "Architecture",
           "place": "Osaka, Japan",
-          "order": 7,
+          "order": 10,
           "width": 1600,
           "height": 1600,
           "camera": "SONY ILCE-7M4",
@@ -380,6 +380,70 @@ window.photoData = {
           "aperture": "f/5.6",
           "iso": "ISO 100",
           "date": "2025:05:27 01:33:05"
+        },
+        {
+          "src": "photography/seoul-palace-eaves.jpg",
+          "thumb": "photography/thumbs/seoul-palace-eaves.jpg",
+          "preview": "photography/variants/seoul-palace-eaves-23d69c0cbd2037c7-1600.jpg",
+          "sources": {
+            "jpeg": [
+              {
+                "src": "photography/variants/seoul-palace-eaves-23d69c0cbd2037c7-600.jpg",
+                "width": 400,
+                "height": 600
+              },
+              {
+                "src": "photography/variants/seoul-palace-eaves-23d69c0cbd2037c7-1200.jpg",
+                "width": 800,
+                "height": 1200
+              },
+              {
+                "src": "photography/variants/seoul-palace-eaves-23d69c0cbd2037c7-1600.jpg",
+                "width": 1067,
+                "height": 1600
+              },
+              {
+                "src": "photography/variants/seoul-palace-eaves-23d69c0cbd2037c7-2400.jpg",
+                "width": 1600,
+                "height": 2400
+              }
+            ],
+            "webp": [
+              {
+                "src": "photography/variants/seoul-palace-eaves-23d69c0cbd2037c7-600.webp",
+                "width": 400,
+                "height": 600
+              },
+              {
+                "src": "photography/variants/seoul-palace-eaves-23d69c0cbd2037c7-1200.webp",
+                "width": 800,
+                "height": 1200
+              },
+              {
+                "src": "photography/variants/seoul-palace-eaves-23d69c0cbd2037c7-1600.webp",
+                "width": 1067,
+                "height": 1600
+              },
+              {
+                "src": "photography/variants/seoul-palace-eaves-23d69c0cbd2037c7-2400.webp",
+                "width": 1600,
+                "height": 2400
+              }
+            ]
+          },
+          "alt": "Painted dancheong eaves of a Korean palace stack upward in green, red and gold against the sky.",
+          "theme": "Architecture",
+          "place": "Seoul, South Korea",
+          "order": 13,
+          "width": 1864,
+          "height": 2796,
+          "camera": "SONY ILCE-7M4",
+          "lens": "SIGMA 24-70mm F2.8 DG DN Art 019",
+          "focalLength": "70mm",
+          "shutterSpeed": "1/500s",
+          "aperture": "f/7.1",
+          "iso": "ISO 100",
+          "date": "2025:05:20 21:01:27"
         },
         {
           "src": "photography/tokyo-tower-framed.jpg",
@@ -434,7 +498,7 @@ window.photoData = {
           "alt": "Tokyo Tower viewed through the narrow frame of an urban staircase.",
           "theme": "Architecture",
           "place": "Tokyo, Japan",
-          "order": 9,
+          "order": 14,
           "width": 4519,
           "height": 6779,
           "camera": "SONY ILCE-7M4",
@@ -498,7 +562,7 @@ window.photoData = {
           "alt": "Hong Kong's illuminated skyline beside the harbour, with a tall tower, orange roads, and dark mountains behind.",
           "theme": "Architecture",
           "place": "Hong Kong",
-          "order": 11,
+          "order": 16,
           "width": 7008,
           "height": 4672,
           "camera": "SONY ILCE-7M4",
@@ -515,6 +579,70 @@ window.photoData = {
       "title": "Landscape & Travel",
       "slug": "landscape-travel",
       "photos": [
+        {
+          "src": "photography/kiyomizu-dera-maples.jpg",
+          "thumb": "photography/thumbs/kiyomizu-dera-maples.jpg",
+          "preview": "photography/variants/kiyomizu-dera-maples-7ba0390216072896-1600.jpg",
+          "sources": {
+            "jpeg": [
+              {
+                "src": "photography/variants/kiyomizu-dera-maples-7ba0390216072896-600.jpg",
+                "width": 400,
+                "height": 600
+              },
+              {
+                "src": "photography/variants/kiyomizu-dera-maples-7ba0390216072896-1200.jpg",
+                "width": 800,
+                "height": 1200
+              },
+              {
+                "src": "photography/variants/kiyomizu-dera-maples-7ba0390216072896-1600.jpg",
+                "width": 1067,
+                "height": 1600
+              },
+              {
+                "src": "photography/variants/kiyomizu-dera-maples-7ba0390216072896-2400.jpg",
+                "width": 1600,
+                "height": 2400
+              }
+            ],
+            "webp": [
+              {
+                "src": "photography/variants/kiyomizu-dera-maples-7ba0390216072896-600.webp",
+                "width": 400,
+                "height": 600
+              },
+              {
+                "src": "photography/variants/kiyomizu-dera-maples-7ba0390216072896-1200.webp",
+                "width": 800,
+                "height": 1200
+              },
+              {
+                "src": "photography/variants/kiyomizu-dera-maples-7ba0390216072896-1600.webp",
+                "width": 1067,
+                "height": 1600
+              },
+              {
+                "src": "photography/variants/kiyomizu-dera-maples-7ba0390216072896-2400.webp",
+                "width": 1600,
+                "height": 2400
+              }
+            ]
+          },
+          "alt": "The red pagoda of Kiyomizu-dera rises above autumn maples, framed by red leaves against a hazy sky.",
+          "theme": "Landscape & Travel",
+          "place": "Kyoto, Japan",
+          "order": 1,
+          "width": 4672,
+          "height": 7008,
+          "camera": "SONY ILCE-7M4",
+          "lens": "FE 70-200mm F2.8 GM OSS II",
+          "focalLength": "70mm",
+          "shutterSpeed": "1/320s",
+          "aperture": "f/4",
+          "iso": "ISO 100",
+          "date": "2026:11:28 02:57:36"
+        },
         {
           "src": "photography/pine-branch-sunset.jpg",
           "thumb": "photography/thumbs/pine-branch-sunset.jpg",
@@ -567,8 +695,8 @@ window.photoData = {
           },
           "alt": "A pine branch catches warm light against a softly blurred hillside and pale sky.",
           "theme": "Landscape & Travel",
-          "place": "",
-          "order": 5,
+          "place": "Stone Mountain, Georgia",
+          "order": 7,
           "width": 3120,
           "height": 2336,
           "camera": "SONY ILCE-7M4",
@@ -578,6 +706,70 @@ window.photoData = {
           "aperture": "f/5.6",
           "iso": "ISO 100",
           "date": "2025:04:12 19:35:20"
+        },
+        {
+          "src": "photography/guilin-karst-bamboo.jpg",
+          "thumb": "photography/thumbs/guilin-karst-bamboo.jpg",
+          "preview": "photography/variants/guilin-karst-bamboo-b1cfc6a722cebbb5-1600.jpg",
+          "sources": {
+            "jpeg": [
+              {
+                "src": "photography/variants/guilin-karst-bamboo-b1cfc6a722cebbb5-600.jpg",
+                "width": 600,
+                "height": 338
+              },
+              {
+                "src": "photography/variants/guilin-karst-bamboo-b1cfc6a722cebbb5-1200.jpg",
+                "width": 1200,
+                "height": 675
+              },
+              {
+                "src": "photography/variants/guilin-karst-bamboo-b1cfc6a722cebbb5-1600.jpg",
+                "width": 1600,
+                "height": 900
+              },
+              {
+                "src": "photography/variants/guilin-karst-bamboo-b1cfc6a722cebbb5-2400.jpg",
+                "width": 2400,
+                "height": 1350
+              }
+            ],
+            "webp": [
+              {
+                "src": "photography/variants/guilin-karst-bamboo-b1cfc6a722cebbb5-600.webp",
+                "width": 600,
+                "height": 338
+              },
+              {
+                "src": "photography/variants/guilin-karst-bamboo-b1cfc6a722cebbb5-1200.webp",
+                "width": 1200,
+                "height": 675
+              },
+              {
+                "src": "photography/variants/guilin-karst-bamboo-b1cfc6a722cebbb5-1600.webp",
+                "width": 1600,
+                "height": 900
+              },
+              {
+                "src": "photography/variants/guilin-karst-bamboo-b1cfc6a722cebbb5-2400.webp",
+                "width": 2400,
+                "height": 1350
+              }
+            ]
+          },
+          "alt": "A single bamboo sprig stands before layers of hazy karst peaks at dusk.",
+          "theme": "Landscape & Travel",
+          "place": "Guilin, China",
+          "order": 8,
+          "width": 7008,
+          "height": 3942,
+          "camera": "SONY ILCE-7M4",
+          "lens": "FE 70-200mm F2.8 GM OSS II",
+          "focalLength": "104mm",
+          "shutterSpeed": "1/125s",
+          "aperture": "f/11",
+          "iso": "ISO 100",
+          "date": "2026:10:23 05:06:30"
         },
         {
           "src": "photography/rider-by-sea.jpg",
@@ -631,8 +823,8 @@ window.photoData = {
           },
           "alt": "A rider sits on a seawall beside a red motorcycle, with ocean waves beyond and empty parking bays in the foreground.",
           "theme": "Landscape & Travel",
-          "place": "",
-          "order": 8,
+          "place": "Kamakura, Japan",
+          "order": 12,
           "width": 5943,
           "height": 2487,
           "camera": "SONY ILCE-7M4",
@@ -649,6 +841,70 @@ window.photoData = {
       "title": "Street",
       "slug": "street",
       "photos": [
+        {
+          "src": "photography/fushimi-inari-torii.jpg",
+          "thumb": "photography/thumbs/fushimi-inari-torii.jpg",
+          "preview": "photography/variants/fushimi-inari-torii-a4c5e8808b3e2b01-1600.jpg",
+          "sources": {
+            "jpeg": [
+              {
+                "src": "photography/variants/fushimi-inari-torii-a4c5e8808b3e2b01-600.jpg",
+                "width": 600,
+                "height": 400
+              },
+              {
+                "src": "photography/variants/fushimi-inari-torii-a4c5e8808b3e2b01-1200.jpg",
+                "width": 1200,
+                "height": 800
+              },
+              {
+                "src": "photography/variants/fushimi-inari-torii-a4c5e8808b3e2b01-1600.jpg",
+                "width": 1600,
+                "height": 1067
+              },
+              {
+                "src": "photography/variants/fushimi-inari-torii-a4c5e8808b3e2b01-2400.jpg",
+                "width": 2400,
+                "height": 1600
+              }
+            ],
+            "webp": [
+              {
+                "src": "photography/variants/fushimi-inari-torii-a4c5e8808b3e2b01-600.webp",
+                "width": 600,
+                "height": 400
+              },
+              {
+                "src": "photography/variants/fushimi-inari-torii-a4c5e8808b3e2b01-1200.webp",
+                "width": 1200,
+                "height": 800
+              },
+              {
+                "src": "photography/variants/fushimi-inari-torii-a4c5e8808b3e2b01-1600.webp",
+                "width": 1600,
+                "height": 1067
+              },
+              {
+                "src": "photography/variants/fushimi-inari-torii-a4c5e8808b3e2b01-2400.webp",
+                "width": 2400,
+                "height": 1600
+              }
+            ]
+          },
+          "alt": "Black kanji painted on vermilion torii gates glow in warm light against deep shadow.",
+          "theme": "Street",
+          "place": "Kyoto, Japan",
+          "order": 6,
+          "width": 7008,
+          "height": 4672,
+          "camera": "SONY ILCE-7M4",
+          "lens": "SIGMA 24-70mm F2.8 DG DN Art 019",
+          "focalLength": "70mm",
+          "shutterSpeed": "1/25s",
+          "aperture": "f/2.8",
+          "iso": "ISO 800",
+          "date": "2026:11:30 05:07:31"
+        },
         {
           "src": "photography/japan-lantern-restaurant.jpg",
           "thumb": "photography/thumbs/japan-lantern-restaurant.jpg",
@@ -702,7 +958,7 @@ window.photoData = {
           "alt": "Red and cream lanterns frame an open restaurant doorway and diners.",
           "theme": "Street",
           "place": "Japan",
-          "order": 10,
+          "order": 15,
           "width": 1872,
           "height": 2808,
           "camera": "SONY ILCE-7M4",
@@ -712,6 +968,76 @@ window.photoData = {
           "aperture": "f/3.2",
           "iso": "ISO 400",
           "date": "2025:05:29 08:16:11"
+        }
+      ]
+    },
+    {
+      "title": "Nature",
+      "slug": "nature",
+      "photos": [
+        {
+          "src": "photography/li-river-cormorant.jpg",
+          "thumb": "photography/thumbs/li-river-cormorant.jpg",
+          "preview": "photography/variants/li-river-cormorant-f838da4efbce23ca-1600.jpg",
+          "sources": {
+            "jpeg": [
+              {
+                "src": "photography/variants/li-river-cormorant-f838da4efbce23ca-600.jpg",
+                "width": 600,
+                "height": 400
+              },
+              {
+                "src": "photography/variants/li-river-cormorant-f838da4efbce23ca-1200.jpg",
+                "width": 1200,
+                "height": 800
+              },
+              {
+                "src": "photography/variants/li-river-cormorant-f838da4efbce23ca-1600.jpg",
+                "width": 1600,
+                "height": 1067
+              },
+              {
+                "src": "photography/variants/li-river-cormorant-f838da4efbce23ca-2400.jpg",
+                "width": 2400,
+                "height": 1600
+              }
+            ],
+            "webp": [
+              {
+                "src": "photography/variants/li-river-cormorant-f838da4efbce23ca-600.webp",
+                "width": 600,
+                "height": 400
+              },
+              {
+                "src": "photography/variants/li-river-cormorant-f838da4efbce23ca-1200.webp",
+                "width": 1200,
+                "height": 800
+              },
+              {
+                "src": "photography/variants/li-river-cormorant-f838da4efbce23ca-1600.webp",
+                "width": 1600,
+                "height": 1067
+              },
+              {
+                "src": "photography/variants/li-river-cormorant-f838da4efbce23ca-2400.webp",
+                "width": 2400,
+                "height": 1600
+              }
+            ]
+          },
+          "alt": "A cormorant spreads its dark wings while perched on the end of a bamboo raft over the river.",
+          "theme": "Nature",
+          "place": "Li River, China",
+          "order": 11,
+          "width": 7008,
+          "height": 4672,
+          "camera": "SONY ILCE-7M4",
+          "lens": "FE 70-200mm F2.8 GM OSS II",
+          "focalLength": "200mm",
+          "shutterSpeed": "1/160s",
+          "aperture": "f/2.8",
+          "iso": "ISO 100",
+          "date": "2026:10:25 05:05:47"
         }
       ]
     }

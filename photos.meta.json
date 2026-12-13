@@ -4,66 +4,96 @@
     "alt": "Repetitive concrete arches creating a tunnel effect inside Uji Station, Japan.",
     "theme": "Architecture",
     "place": "Uji, Japan",
-    "order": 4
+    "order": 5
   },
   "tokyo-tower-framed.jpg": {
     "alt": "Tokyo Tower viewed through the narrow frame of an urban staircase.",
     "theme": "Architecture",
     "place": "Tokyo, Japan",
-    "order": 9
+    "order": 14
   },
   "oculus-nyc.jpg": {
     "alt": "The Oculus structure with One World Trade Center rising in the background in New York City.",
     "theme": "Architecture",
     "place": "New York City",
-    "order": 2
+    "order": 4
   },
   "osaka-lion-shrine.jpg": {
     "alt": "One eye of the lion at Namba Yasaka Shrine appears through hanging paper slips.",
     "theme": "Architecture",
     "place": "Osaka, Japan",
-    "order": 1
+    "order": 2
   },
   "sunset-coda.jpg": {
     "alt": "Orange sunset sky beside a glass facade with vertical mullions.",
     "theme": "Architecture",
-    "place": "",
-    "order": 6
+    "place": "Atlanta",
+    "order": 9
   },
   "pine-branch-sunset.jpg": {
     "alt": "A pine branch catches warm light against a softly blurred hillside and pale sky.",
     "theme": "Landscape & Travel",
-    "place": "",
-    "order": 5
+    "place": "Stone Mountain, Georgia",
+    "order": 7
   },
   "rider-by-sea.jpg": {
     "alt": "A rider sits on a seawall beside a red motorcycle, with ocean waves beyond and empty parking bays in the foreground.",
     "theme": "Landscape & Travel",
-    "place": "",
-    "order": 8
+    "place": "Kamakura, Japan",
+    "order": 12
   },
   "hong-kong-harbour-night.jpg": {
     "alt": "Hong Kong's illuminated skyline beside the harbour, with a tall tower, orange roads, and dark mountains behind.",
     "theme": "Architecture",
     "place": "Hong Kong",
-    "order": 11
+    "order": 16
   },
   "japan-lantern-restaurant.jpg": {
     "alt": "Red and cream lanterns frame an open restaurant doorway and diners.",
     "theme": "Street",
     "place": "Japan",
-    "order": 10
+    "order": 15
   },
   "umeda-sky-circle.jpg": {
     "alt": "Steel escalators cross a circular opening in the roof, with clouds beyond.",
     "theme": "Architecture",
     "place": "Osaka, Japan",
-    "order": 7
+    "order": 10
   },
   "parking-exit.jpg": {
     "alt": "A red EXIT sign on a concrete pillar stands among diagonal cables, painted arrows, and empty parking spaces.",
     "theme": "Architecture",
-    "place": "",
+    "place": "Atlanta",
     "order": 3
+  },
+  "kiyomizu-dera-maples.jpg": {
+    "alt": "The red pagoda of Kiyomizu-dera rises above autumn maples, framed by red leaves against a hazy sky.",
+    "theme": "Landscape & Travel",
+    "place": "Kyoto, Japan",
+    "order": 1
+  },
+  "li-river-cormorant.jpg": {
+    "alt": "A cormorant spreads its dark wings while perched on the end of a bamboo raft over the river.",
+    "theme": "Nature",
+    "place": "Li River, China",
+    "order": 11
+  },
+  "fushimi-inari-torii.jpg": {
+    "alt": "Black kanji painted on vermilion torii gates glow in warm light against deep shadow.",
+    "theme": "Street",
+    "place": "Kyoto, Japan",
+    "order": 6
+  },
+  "guilin-karst-bamboo.jpg": {
+    "alt": "A single bamboo sprig stands before layers of hazy karst peaks at dusk.",
+    "theme": "Landscape & Travel",
+    "place": "Guilin, China",
+    "order": 8
+  },
+  "seoul-palace-eaves.jpg": {
+    "alt": "Painted dancheong eaves of a Korean palace stack upward in green, red and gold against the sky.",
+    "theme": "Architecture",
+    "place": "Seoul, South Korea",
+    "order": 13
   }
 }
