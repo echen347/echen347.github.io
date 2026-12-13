@@ -10,7 +10,7 @@
     "alt": "Tokyo Tower viewed through the narrow frame of an urban staircase.",
     "theme": "Architecture",
     "place": "Tokyo, Japan",
-    "order": 14
+    "order": 15
   },
   "oculus-nyc.jpg": {
     "alt": "The Oculus structure with One World Trade Center rising in the background in New York City.",
@@ -40,19 +40,19 @@
     "alt": "A rider sits on a seawall beside a red motorcycle, with ocean waves beyond and empty parking bays in the foreground.",
     "theme": "Landscape & Travel",
     "place": "Kamakura, Japan",
-    "order": 12
+    "order": 13
   },
   "hong-kong-harbour-night.jpg": {
     "alt": "Hong Kong's illuminated skyline beside the harbour, with a tall tower, orange roads, and dark mountains behind.",
     "theme": "Architecture",
     "place": "Hong Kong",
-    "order": 16
+    "order": 20
   },
   "japan-lantern-restaurant.jpg": {
     "alt": "Red and cream lanterns frame an open restaurant doorway and diners.",
     "theme": "Street",
     "place": "Japan",
-    "order": 15
+    "order": 18
   },
   "umeda-sky-circle.jpg": {
     "alt": "Steel escalators cross a circular opening in the roof, with clouds beyond.",
@@ -94,6 +94,30 @@
     "alt": "Painted dancheong eaves of a Korean palace stack upward in green, red and gold against the sky.",
     "theme": "Architecture",
     "place": "Seoul, South Korea",
-    "order": 13
+    "order": 14
+  },
+  "hong-kong-sunset-skyline.jpg": {
+    "alt": "Hong Kong Island's skyline and Victoria Peak stand in silhouette under dark clouds at an orange sunset over the harbour.",
+    "theme": "Landscape & Travel",
+    "place": "Hong Kong",
+    "order": 17
+  },
+  "kyoto-sun-rays.jpg": {
+    "alt": "Rays of sunlight break through heavy clouds over dark hills and the city below.",
+    "theme": "Landscape & Travel",
+    "place": "Kyoto, Japan",
+    "order": 12
+  },
+  "shanghai-dome-night.jpg": {
+    "alt": "A domed historic building glows gold at night across dark water, with modern towers behind it.",
+    "theme": "Architecture",
+    "place": "Shanghai, China",
+    "order": 19
+  },
+  "hong-kong-rosewood-moon.jpg": {
+    "alt": "An orange moon hangs beside the lit Rosewood tower above the night skyline.",
+    "theme": "Architecture",
+    "place": "Hong Kong",
+    "order": 16
   }
 }
