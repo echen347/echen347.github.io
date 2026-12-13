@@ -27,19 +27,19 @@
   "sunset-coda.jpg": {
     "alt": "Orange sunset sky beside a glass facade with vertical mullions.",
     "theme": "Architecture",
-    "place": "",
+    "place": "Atlanta",
     "order": 6
   },
   "pine-branch-sunset.jpg": {
     "alt": "A pine branch catches warm light against a softly blurred hillside and pale sky.",
     "theme": "Landscape & Travel",
-    "place": "",
+    "place": "Stone Mountain, Georgia",
     "order": 5
   },
   "rider-by-sea.jpg": {
     "alt": "A rider sits on a seawall beside a red motorcycle, with ocean waves beyond and empty parking bays in the foreground.",
     "theme": "Landscape & Travel",
-    "place": "",
+    "place": "Kamakura, Japan",
     "order": 8
   },
   "hong-kong-harbour-night.jpg": {
@@ -63,7 +63,7 @@
   "parking-exit.jpg": {
     "alt": "A red EXIT sign on a concrete pillar stands among diagonal cables, painted arrows, and empty parking spaces.",
     "theme": "Architecture",
-    "place": "",
+    "place": "Atlanta",
     "order": 3
   }
 }
