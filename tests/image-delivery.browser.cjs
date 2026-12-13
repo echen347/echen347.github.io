@@ -123,7 +123,7 @@ async function main() {
           const image = document.querySelector('.bio-flex img');
           return image.complete && image.naturalWidth > 0;
         });
-        assert.ok(!requests.includes('/headshot-cur-cruise.JPG'), 'Homepage must not download the full headshot');
+        assert.ok(!requests.includes('/headshot.png'), 'Homepage must not download the full headshot');
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
       }
       assert.deepEqual(errors, []);

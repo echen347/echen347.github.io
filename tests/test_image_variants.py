@@ -115,7 +115,7 @@ class ImageVariantTests(unittest.TestCase):
 
     def test_headshot_generation_is_part_of_the_same_command(self):
         self.make_source(size=(600, 400))
-        Image.new("RGB", (900, 1200), "green").save("headshot-cur-cruise.JPG")
+        Image.new("RGB", (900, 1200), "green").save(generator.HEADSHOT_SOURCE)
         self.generate()
         for width, height in ((240, 320), (480, 640), (720, 960)):
             for suffix in ("jpg", "webp"):

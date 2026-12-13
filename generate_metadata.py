@@ -32,7 +32,7 @@ import exifread
 PHOTO_DIR = "photography"
 THUMB_DIR = os.path.join(PHOTO_DIR, "thumbs")
 VARIANT_DIR = os.path.join(PHOTO_DIR, "variants")
-HEADSHOT_SOURCE = "headshot-cur-cruise.JPG"
+HEADSHOT_SOURCE = "headshot.png"
 HEADSHOT_DIR = "images/headshot"
 SIDECAR = "photos.meta.json"
 OUTPUT = "photos.js"
