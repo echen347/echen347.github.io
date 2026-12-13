@@ -434,7 +434,7 @@ window.photoData = {
           "alt": "Painted dancheong eaves of a Korean palace stack upward in green, red and gold against the sky.",
           "theme": "Architecture",
           "place": "Seoul, South Korea",
-          "order": 13,
+          "order": 14,
           "width": 1864,
           "height": 2796,
           "camera": "SONY ILCE-7M4",
@@ -498,7 +498,7 @@ window.photoData = {
           "alt": "Tokyo Tower viewed through the narrow frame of an urban staircase.",
           "theme": "Architecture",
           "place": "Tokyo, Japan",
-          "order": 14,
+          "order": 15,
           "width": 4519,
           "height": 6779,
           "camera": "SONY ILCE-7M4",
@@ -508,6 +508,134 @@ window.photoData = {
           "aperture": "f/20",
           "iso": "ISO 100",
           "date": "2025:06:07 00:50:55"
+        },
+        {
+          "src": "photography/hong-kong-rosewood-moon.jpg",
+          "thumb": "photography/thumbs/hong-kong-rosewood-moon.jpg",
+          "preview": "photography/variants/hong-kong-rosewood-moon-182f82294b52453b-1600.jpg",
+          "sources": {
+            "jpeg": [
+              {
+                "src": "photography/variants/hong-kong-rosewood-moon-182f82294b52453b-600.jpg",
+                "width": 600,
+                "height": 450
+              },
+              {
+                "src": "photography/variants/hong-kong-rosewood-moon-182f82294b52453b-1200.jpg",
+                "width": 1200,
+                "height": 900
+              },
+              {
+                "src": "photography/variants/hong-kong-rosewood-moon-182f82294b52453b-1600.jpg",
+                "width": 1600,
+                "height": 1200
+              },
+              {
+                "src": "photography/variants/hong-kong-rosewood-moon-182f82294b52453b-2400.jpg",
+                "width": 2400,
+                "height": 1800
+              }
+            ],
+            "webp": [
+              {
+                "src": "photography/variants/hong-kong-rosewood-moon-182f82294b52453b-600.webp",
+                "width": 600,
+                "height": 450
+              },
+              {
+                "src": "photography/variants/hong-kong-rosewood-moon-182f82294b52453b-1200.webp",
+                "width": 1200,
+                "height": 900
+              },
+              {
+                "src": "photography/variants/hong-kong-rosewood-moon-182f82294b52453b-1600.webp",
+                "width": 1600,
+                "height": 1200
+              },
+              {
+                "src": "photography/variants/hong-kong-rosewood-moon-182f82294b52453b-2400.webp",
+                "width": 2400,
+                "height": 1800
+              }
+            ]
+          },
+          "alt": "An orange moon hangs beside the lit Rosewood tower above the night skyline.",
+          "theme": "Architecture",
+          "place": "Hong Kong",
+          "order": 16,
+          "width": 4032,
+          "height": 3024,
+          "camera": "Apple iPhone 14 Pro Max",
+          "lens": "iPhone 14 Pro Max back camera 9mm f/2.8",
+          "focalLength": "9mm",
+          "shutterSpeed": "1/25s",
+          "aperture": "f/2.8",
+          "iso": "ISO 320",
+          "date": "2026:10:30 22:04:56"
+        },
+        {
+          "src": "photography/shanghai-dome-night.jpg",
+          "thumb": "photography/thumbs/shanghai-dome-night.jpg",
+          "preview": "photography/variants/shanghai-dome-night-1fdab818ac2c8ae8-1600.jpg",
+          "sources": {
+            "jpeg": [
+              {
+                "src": "photography/variants/shanghai-dome-night-1fdab818ac2c8ae8-600.jpg",
+                "width": 337,
+                "height": 600
+              },
+              {
+                "src": "photography/variants/shanghai-dome-night-1fdab818ac2c8ae8-1200.jpg",
+                "width": 675,
+                "height": 1200
+              },
+              {
+                "src": "photography/variants/shanghai-dome-night-1fdab818ac2c8ae8-1600.jpg",
+                "width": 900,
+                "height": 1600
+              },
+              {
+                "src": "photography/variants/shanghai-dome-night-1fdab818ac2c8ae8-2400.jpg",
+                "width": 1350,
+                "height": 2400
+              }
+            ],
+            "webp": [
+              {
+                "src": "photography/variants/shanghai-dome-night-1fdab818ac2c8ae8-600.webp",
+                "width": 337,
+                "height": 600
+              },
+              {
+                "src": "photography/variants/shanghai-dome-night-1fdab818ac2c8ae8-1200.webp",
+                "width": 675,
+                "height": 1200
+              },
+              {
+                "src": "photography/variants/shanghai-dome-night-1fdab818ac2c8ae8-1600.webp",
+                "width": 900,
+                "height": 1600
+              },
+              {
+                "src": "photography/variants/shanghai-dome-night-1fdab818ac2c8ae8-2400.webp",
+                "width": 1350,
+                "height": 2400
+              }
+            ]
+          },
+          "alt": "A domed historic building glows gold at night across dark water, with modern towers behind it.",
+          "theme": "Architecture",
+          "place": "Shanghai, China",
+          "order": 19,
+          "width": 1449,
+          "height": 2576,
+          "camera": "Unknown Camera",
+          "lens": "Unknown Lens",
+          "focalLength": "",
+          "shutterSpeed": "",
+          "aperture": "",
+          "iso": "",
+          "date": ""
         },
         {
           "src": "photography/hong-kong-harbour-night.jpg",
@@ -562,7 +690,7 @@ window.photoData = {
           "alt": "Hong Kong's illuminated skyline beside the harbour, with a tall tower, orange roads, and dark mountains behind.",
           "theme": "Architecture",
           "place": "Hong Kong",
-          "order": 16,
+          "order": 20,
           "width": 7008,
           "height": 4672,
           "camera": "SONY ILCE-7M4",
@@ -772,6 +900,70 @@ window.photoData = {
           "date": "2026:10:23 05:06:30"
         },
         {
+          "src": "photography/kyoto-sun-rays.jpg",
+          "thumb": "photography/thumbs/kyoto-sun-rays.jpg",
+          "preview": "photography/variants/kyoto-sun-rays-be8c44f5eb2cc595-1600.jpg",
+          "sources": {
+            "jpeg": [
+              {
+                "src": "photography/variants/kyoto-sun-rays-be8c44f5eb2cc595-600.jpg",
+                "width": 600,
+                "height": 251
+              },
+              {
+                "src": "photography/variants/kyoto-sun-rays-be8c44f5eb2cc595-1200.jpg",
+                "width": 1200,
+                "height": 502
+              },
+              {
+                "src": "photography/variants/kyoto-sun-rays-be8c44f5eb2cc595-1600.jpg",
+                "width": 1600,
+                "height": 669
+              },
+              {
+                "src": "photography/variants/kyoto-sun-rays-be8c44f5eb2cc595-2400.jpg",
+                "width": 2400,
+                "height": 1004
+              }
+            ],
+            "webp": [
+              {
+                "src": "photography/variants/kyoto-sun-rays-be8c44f5eb2cc595-600.webp",
+                "width": 600,
+                "height": 251
+              },
+              {
+                "src": "photography/variants/kyoto-sun-rays-be8c44f5eb2cc595-1200.webp",
+                "width": 1200,
+                "height": 502
+              },
+              {
+                "src": "photography/variants/kyoto-sun-rays-be8c44f5eb2cc595-1600.webp",
+                "width": 1600,
+                "height": 669
+              },
+              {
+                "src": "photography/variants/kyoto-sun-rays-be8c44f5eb2cc595-2400.webp",
+                "width": 2400,
+                "height": 1004
+              }
+            ]
+          },
+          "alt": "Rays of sunlight break through heavy clouds over dark hills and the city below.",
+          "theme": "Landscape & Travel",
+          "place": "Kyoto, Japan",
+          "order": 12,
+          "width": 7008,
+          "height": 2932,
+          "camera": "SONY ILCE-7M4",
+          "lens": "FE 70-200mm F2.8 GM OSS II",
+          "focalLength": "70mm",
+          "shutterSpeed": "1/125s",
+          "aperture": "f/20",
+          "iso": "ISO 100",
+          "date": "2026:11:28 02:16:30"
+        },
+        {
           "src": "photography/rider-by-sea.jpg",
           "thumb": "photography/thumbs/rider-by-sea.jpg",
           "preview": "photography/variants/rider-by-sea-a09e31c5cb2780cd-1600.jpg",
@@ -824,7 +1016,7 @@ window.photoData = {
           "alt": "A rider sits on a seawall beside a red motorcycle, with ocean waves beyond and empty parking bays in the foreground.",
           "theme": "Landscape & Travel",
           "place": "Kamakura, Japan",
-          "order": 12,
+          "order": 13,
           "width": 5943,
           "height": 2487,
           "camera": "SONY ILCE-7M4",
@@ -834,6 +1026,70 @@ window.photoData = {
           "aperture": "f/10",
           "iso": "ISO 100",
           "date": "2025:06:05 02:25:28"
+        },
+        {
+          "src": "photography/hong-kong-sunset-skyline.jpg",
+          "thumb": "photography/thumbs/hong-kong-sunset-skyline.jpg",
+          "preview": "photography/variants/hong-kong-sunset-skyline-19c1aa37dbfbf43d-1600.jpg",
+          "sources": {
+            "jpeg": [
+              {
+                "src": "photography/variants/hong-kong-sunset-skyline-19c1aa37dbfbf43d-600.jpg",
+                "width": 600,
+                "height": 400
+              },
+              {
+                "src": "photography/variants/hong-kong-sunset-skyline-19c1aa37dbfbf43d-1200.jpg",
+                "width": 1200,
+                "height": 800
+              },
+              {
+                "src": "photography/variants/hong-kong-sunset-skyline-19c1aa37dbfbf43d-1600.jpg",
+                "width": 1600,
+                "height": 1067
+              },
+              {
+                "src": "photography/variants/hong-kong-sunset-skyline-19c1aa37dbfbf43d-2400.jpg",
+                "width": 2400,
+                "height": 1600
+              }
+            ],
+            "webp": [
+              {
+                "src": "photography/variants/hong-kong-sunset-skyline-19c1aa37dbfbf43d-600.webp",
+                "width": 600,
+                "height": 400
+              },
+              {
+                "src": "photography/variants/hong-kong-sunset-skyline-19c1aa37dbfbf43d-1200.webp",
+                "width": 1200,
+                "height": 800
+              },
+              {
+                "src": "photography/variants/hong-kong-sunset-skyline-19c1aa37dbfbf43d-1600.webp",
+                "width": 1600,
+                "height": 1067
+              },
+              {
+                "src": "photography/variants/hong-kong-sunset-skyline-19c1aa37dbfbf43d-2400.webp",
+                "width": 2400,
+                "height": 1600
+              }
+            ]
+          },
+          "alt": "Hong Kong Island's skyline and Victoria Peak stand in silhouette under dark clouds at an orange sunset over the harbour.",
+          "theme": "Landscape & Travel",
+          "place": "Hong Kong",
+          "order": 17,
+          "width": 6268,
+          "height": 4179,
+          "camera": "SONY ILCE-7M4",
+          "lens": "SIGMA 24-70mm F2.8 DG DN Art 019",
+          "focalLength": "70mm",
+          "shutterSpeed": "1/100s",
+          "aperture": "f/14",
+          "iso": "ISO 100",
+          "date": "2026:10:16 05:28:28"
         }
       ]
     },
@@ -958,7 +1214,7 @@ window.photoData = {
           "alt": "Red and cream lanterns frame an open restaurant doorway and diners.",
           "theme": "Street",
           "place": "Japan",
-          "order": 15,
+          "order": 18,
           "width": 1872,
           "height": 2808,
           "camera": "SONY ILCE-7M4",
