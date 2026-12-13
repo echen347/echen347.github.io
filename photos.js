@@ -60,7 +60,7 @@ window.photoData = {
           "alt": "One eye of the lion at Namba Yasaka Shrine appears through hanging paper slips.",
           "theme": "Architecture",
           "place": "Osaka, Japan",
-          "order": 1,
+          "order": 2,
           "width": 1723,
           "height": 2585,
           "camera": "SONY ILCE-7M4",
@@ -124,7 +124,7 @@ window.photoData = {
           "alt": "The Oculus structure with One World Trade Center rising in the background in New York City.",
           "theme": "Architecture",
           "place": "New York City",
-          "order": 2,
+          "order": 3,
           "width": 3847,
           "height": 5770,
           "camera": "FUJIFILM X100V",
@@ -188,7 +188,7 @@ window.photoData = {
           "alt": "A red EXIT sign on a concrete pillar stands among diagonal cables, painted arrows, and empty parking spaces.",
           "theme": "Architecture",
           "place": "Atlanta",
-          "order": 3,
+          "order": 4,
           "width": 6707,
           "height": 4471,
           "camera": "SONY ILCE-7M4",
@@ -252,7 +252,7 @@ window.photoData = {
           "alt": "Repetitive concrete arches creating a tunnel effect inside Uji Station, Japan.",
           "theme": "Architecture",
           "place": "Uji, Japan",
-          "order": 4,
+          "order": 5,
           "width": 1869,
           "height": 2336,
           "camera": "SONY ILCE-7M4",
@@ -316,7 +316,7 @@ window.photoData = {
           "alt": "Orange sunset sky beside a glass facade with vertical mullions.",
           "theme": "Architecture",
           "place": "Atlanta",
-          "order": 6,
+          "order": 7,
           "width": 5547,
           "height": 3120,
           "camera": "SONY ILCE-7M4",
@@ -370,7 +370,7 @@ window.photoData = {
           "alt": "Steel escalators cross a circular opening in the roof, with clouds beyond.",
           "theme": "Architecture",
           "place": "Osaka, Japan",
-          "order": 7,
+          "order": 8,
           "width": 1600,
           "height": 1600,
           "camera": "SONY ILCE-7M4",
@@ -434,7 +434,7 @@ window.photoData = {
           "alt": "Tokyo Tower viewed through the narrow frame of an urban staircase.",
           "theme": "Architecture",
           "place": "Tokyo, Japan",
-          "order": 9,
+          "order": 10,
           "width": 4519,
           "height": 6779,
           "camera": "SONY ILCE-7M4",
@@ -498,7 +498,7 @@ window.photoData = {
           "alt": "Hong Kong's illuminated skyline beside the harbour, with a tall tower, orange roads, and dark mountains behind.",
           "theme": "Architecture",
           "place": "Hong Kong",
-          "order": 11,
+          "order": 12,
           "width": 7008,
           "height": 4672,
           "camera": "SONY ILCE-7M4",
@@ -515,6 +515,70 @@ window.photoData = {
       "title": "Landscape & Travel",
       "slug": "landscape-travel",
       "photos": [
+        {
+          "src": "photography/kiyomizu-dera-maples.jpg",
+          "thumb": "photography/thumbs/kiyomizu-dera-maples.jpg",
+          "preview": "photography/variants/kiyomizu-dera-maples-7ba0390216072896-1600.jpg",
+          "sources": {
+            "jpeg": [
+              {
+                "src": "photography/variants/kiyomizu-dera-maples-7ba0390216072896-600.jpg",
+                "width": 400,
+                "height": 600
+              },
+              {
+                "src": "photography/variants/kiyomizu-dera-maples-7ba0390216072896-1200.jpg",
+                "width": 800,
+                "height": 1200
+              },
+              {
+                "src": "photography/variants/kiyomizu-dera-maples-7ba0390216072896-1600.jpg",
+                "width": 1067,
+                "height": 1600
+              },
+              {
+                "src": "photography/variants/kiyomizu-dera-maples-7ba0390216072896-2400.jpg",
+                "width": 1600,
+                "height": 2400
+              }
+            ],
+            "webp": [
+              {
+                "src": "photography/variants/kiyomizu-dera-maples-7ba0390216072896-600.webp",
+                "width": 400,
+                "height": 600
+              },
+              {
+                "src": "photography/variants/kiyomizu-dera-maples-7ba0390216072896-1200.webp",
+                "width": 800,
+                "height": 1200
+              },
+              {
+                "src": "photography/variants/kiyomizu-dera-maples-7ba0390216072896-1600.webp",
+                "width": 1067,
+                "height": 1600
+              },
+              {
+                "src": "photography/variants/kiyomizu-dera-maples-7ba0390216072896-2400.webp",
+                "width": 1600,
+                "height": 2400
+              }
+            ]
+          },
+          "alt": "The red pagoda of Kiyomizu-dera rises above autumn maples, framed by red leaves against a hazy sky.",
+          "theme": "Landscape & Travel",
+          "place": "Kyoto, Japan",
+          "order": 1,
+          "width": 4672,
+          "height": 7008,
+          "camera": "SONY ILCE-7M4",
+          "lens": "FE 70-200mm F2.8 GM OSS II",
+          "focalLength": "70mm",
+          "shutterSpeed": "1/320s",
+          "aperture": "f/4",
+          "iso": "ISO 100",
+          "date": "2026:11:28 02:57:36"
+        },
         {
           "src": "photography/pine-branch-sunset.jpg",
           "thumb": "photography/thumbs/pine-branch-sunset.jpg",
@@ -568,7 +632,7 @@ window.photoData = {
           "alt": "A pine branch catches warm light against a softly blurred hillside and pale sky.",
           "theme": "Landscape & Travel",
           "place": "Stone Mountain, Georgia",
-          "order": 5,
+          "order": 6,
           "width": 3120,
           "height": 2336,
           "camera": "SONY ILCE-7M4",
@@ -632,7 +696,7 @@ window.photoData = {
           "alt": "A rider sits on a seawall beside a red motorcycle, with ocean waves beyond and empty parking bays in the foreground.",
           "theme": "Landscape & Travel",
           "place": "Kamakura, Japan",
-          "order": 8,
+          "order": 9,
           "width": 5943,
           "height": 2487,
           "camera": "SONY ILCE-7M4",
@@ -702,7 +766,7 @@ window.photoData = {
           "alt": "Red and cream lanterns frame an open restaurant doorway and diners.",
           "theme": "Street",
           "place": "Japan",
-          "order": 10,
+          "order": 11,
           "width": 1872,
           "height": 2808,
           "camera": "SONY ILCE-7M4",
