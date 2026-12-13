@@ -512,50 +512,50 @@ window.photoData = {
         {
           "src": "photography/hong-kong-rosewood-moon.jpg",
           "thumb": "photography/thumbs/hong-kong-rosewood-moon.jpg",
-          "preview": "photography/variants/hong-kong-rosewood-moon-c475ee6f0ed6304d-1600.jpg",
+          "preview": "photography/variants/hong-kong-rosewood-moon-182f82294b52453b-1600.jpg",
           "sources": {
             "jpeg": [
               {
-                "src": "photography/variants/hong-kong-rosewood-moon-c475ee6f0ed6304d-600.jpg",
+                "src": "photography/variants/hong-kong-rosewood-moon-182f82294b52453b-600.jpg",
                 "width": 600,
                 "height": 450
               },
               {
-                "src": "photography/variants/hong-kong-rosewood-moon-c475ee6f0ed6304d-1200.jpg",
+                "src": "photography/variants/hong-kong-rosewood-moon-182f82294b52453b-1200.jpg",
                 "width": 1200,
                 "height": 900
               },
               {
-                "src": "photography/variants/hong-kong-rosewood-moon-c475ee6f0ed6304d-1600.jpg",
+                "src": "photography/variants/hong-kong-rosewood-moon-182f82294b52453b-1600.jpg",
                 "width": 1600,
                 "height": 1200
               },
               {
-                "src": "photography/variants/hong-kong-rosewood-moon-c475ee6f0ed6304d-2016.jpg",
-                "width": 2016,
-                "height": 1512
+                "src": "photography/variants/hong-kong-rosewood-moon-182f82294b52453b-2400.jpg",
+                "width": 2400,
+                "height": 1800
               }
             ],
             "webp": [
               {
-                "src": "photography/variants/hong-kong-rosewood-moon-c475ee6f0ed6304d-600.webp",
+                "src": "photography/variants/hong-kong-rosewood-moon-182f82294b52453b-600.webp",
                 "width": 600,
                 "height": 450
               },
               {
-                "src": "photography/variants/hong-kong-rosewood-moon-c475ee6f0ed6304d-1200.webp",
+                "src": "photography/variants/hong-kong-rosewood-moon-182f82294b52453b-1200.webp",
                 "width": 1200,
                 "height": 900
               },
               {
-                "src": "photography/variants/hong-kong-rosewood-moon-c475ee6f0ed6304d-1600.webp",
+                "src": "photography/variants/hong-kong-rosewood-moon-182f82294b52453b-1600.webp",
                 "width": 1600,
                 "height": 1200
               },
               {
-                "src": "photography/variants/hong-kong-rosewood-moon-c475ee6f0ed6304d-2016.webp",
-                "width": 2016,
-                "height": 1512
+                "src": "photography/variants/hong-kong-rosewood-moon-182f82294b52453b-2400.webp",
+                "width": 2400,
+                "height": 1800
               }
             ]
           },
@@ -563,15 +563,15 @@ window.photoData = {
           "theme": "Architecture",
           "place": "Hong Kong",
           "order": 16,
-          "width": 2016,
-          "height": 1512,
-          "camera": "Unknown Camera",
-          "lens": "Unknown Lens",
-          "focalLength": "",
-          "shutterSpeed": "",
-          "aperture": "",
-          "iso": "",
-          "date": ""
+          "width": 4032,
+          "height": 3024,
+          "camera": "Apple iPhone 14 Pro Max",
+          "lens": "iPhone 14 Pro Max back camera 9mm f/2.8",
+          "focalLength": "9mm",
+          "shutterSpeed": "1/25s",
+          "aperture": "f/2.8",
+          "iso": "ISO 320",
+          "date": "2026:10:30 22:04:56"
         },
         {
           "src": "photography/shanghai-dome-night.jpg",
