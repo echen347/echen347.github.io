@@ -849,12 +849,12 @@
 
   // ---------- Heading hover stan-translations (Phase 5.5) ----------
   // Keys must exactly match a heading's text (lowercased) to fire on hover.
-  // index.html headings: Research / Publications / Contact.
+  // index.html headings: Research / Papers / Contact.
   // academic.html: the two "Highlighted ... Coursework" h4s.
   // writing.html: Featured Post. (photography.html has no main headings.)
   const HEADING_TRANSLATIONS = {
     'research': "googling her schedule. that's the research",
-    'publications': "her discography clears my papers ngl",
+    'papers': "her discography clears my papers ngl",
     'contact': "dm me kkura fancams ONLY",
     'highlighted mathematics coursework': "math? no. thinking about kkura? yes",
     'highlighted computer science & ece coursework': "should be coding, editing her fancams instead",
